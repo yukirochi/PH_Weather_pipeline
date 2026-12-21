@@ -1,5 +1,8 @@
 # PH Weather Pulse
 
+![Project overview](./ph_weather.jpg)
+
+
 A data engineering pipeline that collects real-time weather observations from five major Philippine cities, stores and transforms the data using a modular stack, and surfaces insights through a live dashboard. The project is actively in development and planned for migration to Snowflake as the cloud data warehouse.
 
 ---
